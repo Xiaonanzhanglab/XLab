@@ -25,8 +25,8 @@ E-mail: [xiaonan.zhang@igp.uu.se](mailto:xiaonan.zhang@igp.uu.se)
 
 Visiting address: 
 Dag Hammarskjölds väg 20, 
-751 85 Uppsala
+751 85 Uppsala, Sweden
 
 Postal address:
 Rudbecklaboratoriet
-751 85 Uppsala
+751 85 Uppsala, Sweden
